@@ -1,5 +1,5 @@
 # Custom rules for Salad
-# Generated at 2026-11-22 03:08:50
+# Generated at 2026-11-29 03:09:02
 payload:
   - DOMAIN-SUFFIX,.salad.io
   - DOMAIN-SUFFIX,.salad.com
