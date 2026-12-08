@@ -1,5 +1,5 @@
 # Custom rules for Tailscale
-# Generated at 2026-12-01 03:11:57
+# Generated at 2026-12-08 03:08:45
 
 DOMAIN-SUFFIX,.tailscale.com
 IP-CIDR,192.200.0.0/24

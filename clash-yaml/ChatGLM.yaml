@@ -1,5 +1,5 @@
 # Custom rules for ChatGLM
-# Generated at 2026-12-01 03:11:57
+# Generated at 2026-12-08 03:08:45
 payload:
   - DOMAIN-SUFFIX,bigmodel.cn
   - DOMAIN-SUFFIX,chatglm.cn
